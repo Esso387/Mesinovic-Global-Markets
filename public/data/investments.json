@@ -1,0 +1,363 @@
+{
+  "asOf": "6 Dec 2026",
+  "audUsd": 0.6586,
+  "exportedAt": "2026-12-06T10:46:54+00:00",
+  "workbook": "Mesinovic_Investments_Dashboard.xlsx",
+  "us": {
+    "title": "Top 5 US Stocks · by Market Cap",
+    "subtitle": "Source: StockTitan, close 4 Dec 2026 · Change = 7-day move",
+    "capCurrency": "USD",
+    "changeLabel": "7-Day Change",
+    "rows": [
+      {
+        "rank": 1,
+        "ticker": "AAPL",
+        "name": "Apple Inc.",
+        "exchange": "NASDAQ",
+        "country": "United States",
+        "sector": "Technology",
+        "currency": "USD",
+        "price": 345.87,
+        "marketCapBn": 5030,
+        "change": -0.035,
+        "share": 0.2798
+      },
+      {
+        "rank": 2,
+        "ticker": "GOOGL",
+        "name": "Alphabet Inc.",
+        "exchange": "NASDAQ",
+        "country": "United States",
+        "sector": "Communication Services",
+        "currency": "USD",
+        "price": 285.39,
+        "marketCapBn": 3510,
+        "change": 0.038,
+        "share": 0.1952
+      },
+      {
+        "rank": 3,
+        "ticker": "NVDA",
+        "name": "NVIDIA Corp.",
+        "exchange": "NASDAQ",
+        "country": "United States",
+        "sector": "Semiconductors",
+        "currency": "USD",
+        "price": 138.81,
+        "marketCapBn": 3350,
+        "change": -0.078,
+        "share": 0.1863
+      },
+      {
+        "rank": 4,
+        "ticker": "MSFT",
+        "name": "Microsoft Corp.",
+        "exchange": "NASDAQ",
+        "country": "United States",
+        "sector": "Technology",
+        "currency": "USD",
+        "price": 450,
+        "marketCapBn": 3340,
+        "change": -0.087,
+        "share": 0.1858
+      },
+      {
+        "rank": 5,
+        "ticker": "AMZN",
+        "name": "Amazon.com Inc.",
+        "exchange": "NASDAQ",
+        "country": "United States",
+        "sector": "Consumer Discretionary",
+        "currency": "USD",
+        "price": 254.52,
+        "marketCapBn": 2750,
+        "change": 0.002,
+        "share": 0.1529
+      }
+    ]
+  },
+  "asx": {
+    "title": "Top 5 ASX Stocks · by Market Cap",
+    "subtitle": "Source: Tickerplace, 6 Dec 2026 snapshot (Fri 5 Dec close) · A$ · Change = last session",
+    "capCurrency": "AUD",
+    "changeLabel": "Day Change",
+    "rows": [
+      {
+        "rank": 1,
+        "ticker": "CBA",
+        "name": "Commonwealth Bank of Australia",
+        "exchange": "ASX",
+        "country": "Australia",
+        "sector": "Financials",
+        "currency": "AUD",
+        "price": 176.74,
+        "marketCapBn": 295.48,
+        "change": 0.0104,
+        "share": 0.3083,
+        "marketCapUsdBn": 194.6
+      },
+      {
+        "rank": 2,
+        "ticker": "BHP",
+        "name": "BHP Group Ltd",
+        "exchange": "ASX",
+        "country": "Australia",
+        "sector": "Materials",
+        "currency": "AUD",
+        "price": 57.09,
+        "marketCapBn": 290.19,
+        "change": -0.0056,
+        "share": 0.3028,
+        "marketCapUsdBn": 191.12
+      },
+      {
+        "rank": 3,
+        "ticker": "WBC",
+        "name": "Westpac Banking Corp.",
+        "exchange": "ASX",
+        "country": "Australia",
+        "sector": "Financials",
+        "currency": "AUD",
+        "price": 37.72,
+        "marketCapBn": 128.83,
+        "change": 0.0056,
+        "share": 0.1344,
+        "marketCapUsdBn": 84.85
+      },
+      {
+        "rank": 4,
+        "ticker": "ANZ",
+        "name": "ANZ Group Holdings",
+        "exchange": "ASX",
+        "country": "Australia",
+        "sector": "Financials",
+        "currency": "AUD",
+        "price": 41.09,
+        "marketCapBn": 123.79,
+        "change": 0.0083,
+        "share": 0.1292,
+        "marketCapUsdBn": 81.53
+      },
+      {
+        "rank": 5,
+        "ticker": "NAB",
+        "name": "National Australia Bank",
+        "exchange": "ASX",
+        "country": "Australia",
+        "sector": "Financials",
+        "currency": "AUD",
+        "price": 38.57,
+        "marketCapBn": 120,
+        "change": -0.0049,
+        "share": 0.1252,
+        "marketCapUsdBn": 79.03
+      }
+    ]
+  },
+  "world": {
+    "title": "Top 5 World (ex-US) Stocks · by Market Cap",
+    "subtitle": "Source: TradingView, retrieved 28 Nov 2026 · price in local currency, cap in US$ · Change = last session",
+    "capCurrency": "USD",
+    "changeLabel": "Day Change",
+    "rows": [
+      {
+        "rank": 1,
+        "ticker": "2330",
+        "name": "Taiwan Semiconductor (TSMC)",
+        "exchange": "TWSE",
+        "country": "Taiwan",
+        "sector": "Semiconductors",
+        "currency": "TWD",
+        "price": 2180,
+        "marketCapBn": 1720,
+        "change": 0.0163,
+        "share": 0.3216
+      },
+      {
+        "rank": 2,
+        "ticker": "2222",
+        "name": "Saudi Aramco",
+        "exchange": "Tadawul",
+        "country": "Saudi Arabia",
+        "sector": "Energy",
+        "currency": "SAR",
+        "price": 26.38,
+        "marketCapBn": 1700,
+        "change": 0.0046,
+        "share": 0.3179
+      },
+      {
+        "rank": 3,
+        "ticker": "005930",
+        "name": "Samsung Electronics",
+        "exchange": "KRX",
+        "country": "South Korea",
+        "sector": "Technology",
+        "currency": "KRW",
+        "price": 179100,
+        "marketCapBn": 847.3,
+        "change": 0.0455,
+        "share": 0.1584
+      },
+      {
+        "rank": 4,
+        "ticker": "000660",
+        "name": "SK hynix",
+        "exchange": "KRX",
+        "country": "South Korea",
+        "sector": "Semiconductors",
+        "currency": "KRW",
+        "price": 1110000,
+        "marketCapBn": 579.23,
+        "change": 0.0541,
+        "share": 0.1083
+      },
+      {
+        "rank": 5,
+        "ticker": "ASML",
+        "name": "ASML Holding",
+        "exchange": "Euronext Amsterdam",
+        "country": "Netherlands",
+        "sector": "Semiconductor Equipment",
+        "currency": "EUR",
+        "price": 1198,
+        "marketCapBn": 501.86,
+        "change": 0.0255,
+        "share": 0.0938
+      }
+    ]
+  },
+  "etfs": {
+    "title": "Top 10 Performing ETFs · 2026 Year to Date",
+    "subtitle": "Source: ChartRow, close 4 Dec 2026 · non-leveraged US-listed ETFs · total return, distributions reinvested",
+    "rows": [
+      {
+        "rank": 1,
+        "ticker": "USO",
+        "name": "United States Oil Fund",
+        "category": "Commodity: Crude Oil",
+        "expenseRatio": 0.0086,
+        "aumBn": null,
+        "ytdReturn": 1.004
+      },
+      {
+        "rank": 2,
+        "ticker": "CIBR",
+        "name": "First Trust Nasdaq Cybersecurity ETF",
+        "category": "Thematic: Cybersecurity",
+        "expenseRatio": 0.0058,
+        "aumBn": 17,
+        "ytdReturn": 0.564
+      },
+      {
+        "rank": 3,
+        "ticker": "EWY",
+        "name": "iShares MSCI South Korea ETF",
+        "category": "Country: South Korea",
+        "expenseRatio": 0.0059,
+        "aumBn": 28,
+        "ytdReturn": 0.523
+      },
+      {
+        "rank": 4,
+        "ticker": "XLE",
+        "name": "Energy Select Sector SPDR Fund",
+        "category": "Sector: Energy",
+        "expenseRatio": 0.0008,
+        "aumBn": 36,
+        "ytdReturn": 0.435
+      },
+      {
+        "rank": 5,
+        "ticker": "EWT",
+        "name": "iShares MSCI Taiwan ETF",
+        "category": "Country: Taiwan",
+        "expenseRatio": 0.0059,
+        "aumBn": 12,
+        "ytdReturn": 0.414
+      },
+      {
+        "rank": 6,
+        "ticker": "VDE",
+        "name": "Vanguard Energy ETF",
+        "category": "Sector: Energy",
+        "expenseRatio": 0.0009,
+        "aumBn": 11,
+        "ytdReturn": 0.411
+      },
+      {
+        "rank": 7,
+        "ticker": "SOXX",
+        "name": "iShares Semiconductor ETF",
+        "category": "Sector: Semiconductors",
+        "expenseRatio": 0.0033,
+        "aumBn": 48,
+        "ytdReturn": 0.373
+      },
+      {
+        "rank": 8,
+        "ticker": "IBB",
+        "name": "iShares Biotechnology ETF",
+        "category": "Sector: Biotech",
+        "expenseRatio": 0.0044,
+        "aumBn": 11,
+        "ytdReturn": 0.354
+      },
+      {
+        "rank": 9,
+        "ticker": "XBI",
+        "name": "SPDR S&P Biotech ETF",
+        "category": "Sector: Biotech",
+        "expenseRatio": 0.0035,
+        "aumBn": 11,
+        "ytdReturn": 0.35
+      },
+      {
+        "rank": 10,
+        "ticker": "SCHD",
+        "name": "Schwab U.S. Dividend Equity ETF",
+        "category": "Income: Dividend",
+        "expenseRatio": 0.0006,
+        "aumBn": 112,
+        "ytdReturn": 0.334
+      }
+    ]
+  },
+  "sources": [
+    {
+      "sheet": "US Stocks",
+      "source": "StockTitan — Largest Companies by Market Cap",
+      "url": "https://www.stocktitan.net/rankings/companies-market-cap",
+      "asOf": "Close 4 Dec 2026",
+      "notes": "Change column = 7-day move"
+    },
+    {
+      "sheet": "ASX Stocks",
+      "source": "Tickerplace — Biggest ASX Companies by Market Cap",
+      "url": "https://tickerplace.com/markets/asx/biggest-asx-companies-list-by-market-cap",
+      "asOf": "Snapshot 6 Dec 2026 (Fri 5 Dec close)",
+      "notes": "Change = last session. Rio Tinto & Newmont excluded: source counts their global group / NYSE value"
+    },
+    {
+      "sheet": "ASX Stocks (FX check)",
+      "source": "DividendData — Largest Australian Stocks (USD)",
+      "url": "https://www.dividenddata.com/list/australia-stocks",
+      "asOf": "6 Dec 2026",
+      "notes": "Used to derive the implied AUD/USD rate"
+    },
+    {
+      "sheet": "World Stocks",
+      "source": "TradingView — Largest non-US companies",
+      "url": "https://www.tradingview.com/markets/world-stocks/worlds-non-us-companies/",
+      "asOf": "Retrieved 28 Nov 2026",
+      "notes": "Prices in local currency; market cap in USD; change = last session"
+    },
+    {
+      "sheet": "Top ETFs",
+      "source": "ChartRow — Best-Performing ETFs of 2026 (non-leveraged)",
+      "url": "https://chartrow.com/lists/top-performing-etfs",
+      "asOf": "Close 4 Dec 2026",
+      "notes": "YTD total return, distributions reinvested"
+    }
+  ]
+}

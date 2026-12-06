@@ -31,6 +31,7 @@ import { ExportDataModal } from './components/ExportDataModal.tsx';
 import { EarningsCalendar } from './components/EarningsCalendar.tsx';
 import { SmartMoneyTracker } from './components/SmartMoneyTracker.tsx';
 import { SmartMoneyAlertBanner } from './components/SmartMoneyAlertBanner.tsx';
+import { InvestmentsView } from './components/InvestmentsView.tsx';
 import { 
   Globe, 
   ListFilter, 
@@ -364,6 +365,7 @@ export default function App() {
           <div className="flex items-center gap-1 overflow-x-auto no-scrollbar py-1 text-xs font-mono">
             {[
               { id: 'dashboard', label: 'Global Overview', icon: Globe },
+              { id: 'investments', label: 'Investments', icon: FileSpreadsheet },
               { id: 'chart', label: 'Technical Chart', icon: BarChart2 },
               { id: 'compare', label: 'Compare Assets', icon: Scale },
               { id: 'ai-analysis', label: 'AI Deep-Dive', icon: Sparkles },
@@ -981,6 +983,9 @@ export default function App() {
             onAnalyzeStock={handleAnalyzeFromAnywhere}
           />
         )}
+
+        {/* VIEW: INVESTMENTS DASHBOARD (mirrors the Excel workbook via public/data/investments.json) */}
+        {activeTab === 'investments' && <InvestmentsView />}
 
         {/* VIEW 10: SET FOR LIFE FAB5 SYNDICATE & AUTOMATION HUB */}
         {activeTab === 'syndicate' && (
